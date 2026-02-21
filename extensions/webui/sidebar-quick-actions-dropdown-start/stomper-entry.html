@@ -1,0 +1,12 @@
+<!-- Prompt Stomper -->
+<div x-data>
+  <button
+    x-move-before=".quick-actions-dropdown .dropdown-separator"
+    class="dropdown-item"
+    id="prompt-stomper-dropdown"
+    title="Prompt Stomper"
+    @click="openModal('../plugins/prompt_stomper/webui/stomper-dashboard.html'); dropdownOpen = false">
+    <span class="material-symbols-outlined">shield</span>
+    <span>Prompt Stomper</span>
+  </button>
+</div>

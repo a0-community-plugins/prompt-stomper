@@ -1,0 +1,8 @@
+{
+  "name": "Prompt Stomper",
+  "description": "Detects and prevents prompt injection attacks — direct and indirect.",
+  "version": "1.0.0",
+  "settings_sections": [],
+  "per_project_config": false,
+  "per_agent_config": false
+}
